@@ -1,0 +1,2 @@
+7z2hashcat belongs to the PUBLIC DOMAIN, donated to hashcat.
+Credits: hashcat and philsmd. Source: https://github.com/philsmd/7z2hashcat

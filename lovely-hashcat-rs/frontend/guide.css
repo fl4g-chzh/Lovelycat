@@ -1,0 +1,70 @@
+.app-nav { min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+.app-nav .nav-item { flex-shrink: 0; }
+#guideView.active { display: block; overflow: auto; }
+.guide-page { max-width: 1520px; margin: 0 auto; padding: 18px 24px 24px; }
+.guide-heading { margin-bottom: 18px; }
+.guide-heading h2 { margin: 0 0 4px; font-size: 23px; color: var(--text); }
+.guide-heading h2::first-letter { color: inherit; }
+.guide-heading p, .guide-hint { color: var(--muted); font-size: 13px; line-height: 1.6; }
+.guide-entry-tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.guide-entry-tabs > button { flex: 1 1 0; min-width: 0; min-height: 44px; border-radius: 10px; background: var(--surface); color: var(--muted); border-color: var(--edge); font-size: 14px; }
+.guide-entry-tabs > button[aria-selected=true] { color: var(--text); background: var(--primary-soft); border-color: var(--primary); }
+.guide-entry-tabs > button.dragging { outline: 2px dashed var(--primary); outline-offset: 2px; }
+#guideHashPanel > label { margin-top: 0; font-size: 15px; font-weight: 650; }
+#guideHashText { min-height: 180px; max-height: 360px; }
+#guideHashPanel > .guide-hint { margin-top: 10px; }
+.guide-hash-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+#guideHashStatus:not(:empty) { margin-bottom: 0; }
+.guide-file-format-note { margin-bottom: 14px; }
+.guide-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.guide-card { min-width: 0; padding: 18px; background: var(--surface); border: 1px solid var(--edge); border-radius: 12px; }
+.guide-card h3 { margin: 0; font-size: 15px; color: var(--text); }
+.guide-card-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+.guide-card .guide-drop { display: flex; align-items: center; width: 100%; gap: 14px; padding: 16px; white-space: normal; text-align: left; background: var(--surface-soft); border: 1px dashed var(--edge); border-radius: 10px; }
+.guide-card .guide-drop.dragging { background: var(--primary-soft); border-color: var(--primary); }
+.guide-file-icon { display: grid; place-items: center; flex: 0 0 36px; height: 36px; border-radius: 8px; background: var(--surface); font: 18px/1 "Segoe Fluent Icons", "Segoe MDL2 Assets"; color: var(--muted); }
+.guide-drop strong, .guide-drop small { display: block; }
+.guide-drop small { margin-top: 4px; color: var(--muted); font-size: 12px; font-weight: 400; }
+.guide-files { list-style: none; margin: 12px 0 0; padding: 0; max-height: 300px; overflow: auto; }
+.guide-files:empty { display: none; }
+.guide-files > li { display: flex; align-items: center; gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.guide-files > li:last-child { border-bottom: 0; }
+.guide-files label { display: flex; align-items: center; flex: 1; min-width: 0; gap: 8px; margin: 0; cursor: pointer; }
+.guide-files label > span { min-width: 0; overflow-wrap: anywhere; }
+.guide-files strong, .guide-files small { display: block; }
+.guide-files small { color: var(--muted); font-size: 11px; font-weight: 400; }
+.guide-files input[type=radio] { flex: 0 0 auto; accent-color: var(--primary); }
+.guide-files button { flex-shrink: 0; min-height: 27px; padding: 3px 7px; font-size: 12px; }
+.guide-file-actions, .guide-scan-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.guide-file-actions p { flex: 1; overflow-wrap: anywhere; }
+.guide-scan-actions > button { flex: 1 1 150px; }
+#guideKeywords { margin-top: 6px; min-height: 134px; max-height: 300px; }
+.guide-scan-actions + .guide-hint { margin-top: 10px; }
+.guide-status { margin: 14px 0; color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; }
+.guide-status:empty { margin: 0; }
+.guide-status[data-state=error] { color: var(--err); }
+.guide-status[data-state=done] { color: var(--ok); }
+.guide-result-file + .guide-result-file { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--edge); }
+.guide-result-disclaimer { margin-bottom: 14px; }
+.guide-result-head { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 10px; }
+.guide-result-head > div { flex: 1; min-width: 0; }
+.guide-result-head h4 { font-size: 14px; font-weight: 650; overflow-wrap: anywhere; }
+.guide-result-path, .guide-result-state { margin-top: 3px; font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.guide-result-state[data-state=error], .guide-result-state[data-state=partial], .guide-result-state[data-state=unsupported] { color: var(--warn); }
+.guide-result-notes { margin-top: 7px; padding-left: 18px; font-size: 12px; line-height: 1.6; color: var(--muted); overflow-wrap: anywhere; }
+.guide-matches { list-style: none; margin: 10px 0 0; padding: 0; }
+.guide-match { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 6px 12px; padding: 10px 12px; background: var(--console); border: 1px solid var(--line); border-radius: 8px; }
+.guide-match + .guide-match { margin-top: 7px; }
+.guide-match-meta { min-width: 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.guide-match-meta strong { color: var(--text); margin-right: 10px; }
+.guide-match-context { grid-column: 1 / -1; min-width: 0; max-height: 120px; overflow: auto; margin: 0; font: 12px/1.6 "Cascadia Mono", Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.guide-match button { min-height: 25px; padding: 2px 8px; font-size: 12px; }
+body:has(#guideView.active) #pathCopyDrop { display: none; }
+@media (max-width: 850px) { .guide-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) {
+  .guide-page { padding: 14px 12px 18px; }
+  .guide-card { padding: 12px; }
+  .guide-card .guide-drop { padding: 12px; gap: 10px; }
+  .guide-match { gap: 6px; padding: 9px; }
+  .guide-result-head > div { flex-basis: 100%; }
+}

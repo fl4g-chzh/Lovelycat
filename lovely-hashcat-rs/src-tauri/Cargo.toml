@@ -1,0 +1,29 @@
+[package]
+name = "hashcat-gui-rs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+
+[build-dependencies]
+tauri-build = { version = "1.5", features = [] }
+
+[dependencies]
+parking_lot = "0.12"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "1.8.3", features = ["dialog-open", "dialog-save", "path-all", "shell-open", "window-close", "window-minimize", "window-maximize", "window-unmaximize", "window-start-dragging"] }
+dirs = "5"
+same-file = "1"
+tempfile = "3"
+
+[target.'cfg(windows)'.dependencies]
+clipboard-win = "5.4"
+windows-sys = { version = "0.48", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Security", "Win32_System_Console", "Win32_System_Pipes", "Win32_System_Threading", "Win32_UI_WindowsAndMessaging"] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.release]
+opt-level = 2
+codegen-units = 4

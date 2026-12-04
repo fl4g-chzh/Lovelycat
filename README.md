@@ -19,6 +19,10 @@
   </picture>
 </p>
 
+## Tauri 桌面版
+
+另有 [LovelyHashcat 的 Rust / Tauri 源码](lovely-hashcat-rs/README.md)，包含直接哈希输入、文件线索搜索和字典规则预览。请在 `lovely-hashcat-rs` 目录构建。
+
 ## 快速开始
 
 在 Windows x64 上安装 Rust MSVC 工具链、Visual Studio C++ 构建工具和 Windows SDK。项目已在 Rust 1.93.1 上验证。[Rust MSVC 构建文档](https://doc.rust-lang.org/rustc/platform-support/windows-msvc.html)

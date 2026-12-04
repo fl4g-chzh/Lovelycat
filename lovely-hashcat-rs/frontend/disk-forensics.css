@@ -1,0 +1,48 @@
+#forensicsView.active { display: block; overflow: auto; }
+.disk-page { display: grid; gap: 16px; max-width: 1520px; margin: 0 auto; padding: 18px 24px 24px; }
+.disk-heading h2 { margin: 0 0 4px; font-size: 23px; color: var(--text); }
+.disk-heading h2::first-letter { color: inherit; }
+.disk-heading p, .disk-hint, #diskEmpty, .disk-message { color: var(--muted); line-height: 1.6; }
+.disk-card { min-width: 0; padding: 18px; border: 1px solid var(--edge); border-radius: 12px; background: var(--surface); }
+.disk-card-head, .disk-actions { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.disk-card-head { margin-bottom: 12px; }
+.disk-card h3 { font-size: 15px; color: var(--text); }
+.disk-card .disk-drop {
+  display: flex; align-items: center; gap: 14px; width: 100%; min-height: 76px; padding: 12px 16px;
+  text-align: start; white-space: normal; background: var(--surface-soft); border: 1px solid var(--edge); border-radius: 10px;
+}
+.disk-card .disk-drop.dragging { border-color: var(--primary); background: var(--primary-soft); }
+.disk-file-symbol { display: grid; place-items: center; flex: none; width: 38px; height: 38px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; color: var(--primary); }
+.disk-file-symbol::before { content: ""; width: 16px; height: 12px; border: 2px solid currentColor; border-radius: 3px; box-shadow: inset 0 -3px var(--surface), inset 0 -4px currentColor; }
+.disk-file-caption { min-width: 0; display: grid; gap: 3px; font-size: 12px; font-weight: 400; color: var(--muted); overflow-wrap: anywhere; }
+.disk-file-caption strong { color: var(--text); font-size: 14px; }
+#diskImagePath:empty, .disk-message:empty { display: none; }
+.disk-actions:has(:not([hidden]):not(:empty)) { margin-top: 12px; }
+.disk-actions button { margin-left: auto; flex-shrink: 0; }
+.disk-message, .disk-notes { overflow-wrap: anywhere; }
+.disk-message[data-error="true"] { color: var(--err); }
+.disk-facts { display: flex; flex-wrap: wrap; gap: 8px 36px; margin: 0 0 14px; }
+.disk-facts div { display: flex; align-items: baseline; gap: 8px; }
+.disk-facts dt, .disk-hint { color: var(--muted); font-size: 12px; }
+.disk-facts dd { font-weight: 650; }
+.disk-table-wrap { overflow: auto; }
+.disk-table-wrap table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.disk-table-wrap th, .disk-table-wrap td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); }
+.disk-table-wrap th { color: var(--muted); white-space: nowrap; background: var(--surface-soft); }
+.disk-table-wrap td { overflow-wrap: anywhere; }
+.disk-table-wrap td:nth-child(-n+3) { white-space: nowrap; }
+.disk-notes { margin-top: 10px; padding-left: 20px; color: var(--muted); }
+#diskExportFields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; gap: 8px 16px; padding: 0; margin: 0; border: 0; min-inline-size: 0; }
+#diskExportFields label { display: block; margin: 0 0 4px; }
+#diskCredential { width: 100%; min-height: 34px; padding: 6px 10px; font: inherit; border: 1px solid var(--edge); border-radius: 8px; color: var(--text); background: var(--surface); }
+#diskCredential:focus { outline: 2px solid var(--primary); outline-offset: 1px; }
+.disk-hint, #diskExportStatus:not(:empty) { margin-top: 8px; }
+@media (max-width: 650px) {
+  .app-nav { gap: 0; }
+  .app-nav .nav-item { padding-inline: 6px; }
+  .disk-page { padding: 12px; }
+  #diskExportFields { grid-template-columns: 1fr; }
+}
+@media (max-width: 380px) {
+  .window-bar .brand-copy { display: none; }
+}

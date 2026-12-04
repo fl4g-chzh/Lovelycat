@@ -1,0 +1,958 @@
+[
+ {
+  "sig": "$agilekeychain$",
+  "default_mode": "",
+  "modes": [],
+  "names": "1Password legacy Agile Keychain (John)"
+ },
+ {
+  "sig": "$cloudkeychain$",
+  "default_mode": "",
+  "modes": [],
+  "names": "1Password legacy Cloud Keychain (John)"
+ },
+ {
+  "sig": "$enpass$",
+  "default_mode": "",
+  "modes": [],
+  "names": "Enpass legacy walletx (John)"
+ },
+ {
+  "sig": "$knx-ip-secure-device-authentication-code$",
+  "default_mode": "25900",
+  "modes": [
+   "25900"
+  ],
+  "names": "KNX IP Secure - Device Authentication Code"
+ },
+ {
+  "sig": "$pbkdf2-hmac-sha512$",
+  "default_mode": "32070",
+  "modes": [
+   "32070"
+  ],
+  "names": "NetIQ SSPR (PBKDF2WithHmacSHA512)"
+ },
+ {
+  "sig": "$pbkdf2-hmac-sha1$",
+  "default_mode": "32050",
+  "modes": [
+   "32050"
+  ],
+  "names": "NetIQ SSPR (PBKDF2WithHmacSHA1)"
+ },
+ {
+  "sig": "$MSONLINEACCOUNT$",
+  "default_mode": "33700",
+  "modes": [
+   "33700"
+  ],
+  "names": "Microsoft Online Account (PBKDF2-HMAC-SHA256 + AES256)"
+ },
+ {
+  "sig": "$mobilekeychain$",
+  "default_mode": "31800",
+  "modes": [
+   "31800"
+  ],
+  "names": "1Password, mobilekeychain (1Password 8)"
+ },
+ {
+  "sig": "$itunes_backup$",
+  "default_mode": "14700",
+  "modes": [
+   "14700",
+   "14800"
+  ],
+  "names": "iTunes backup < 10.0"
+ },
+ {
+  "sig": "$pbkdf2-sha512$",
+  "default_mode": "20200",
+  "modes": [
+   "20200"
+  ],
+  "names": "Python passlib pbkdf2-sha512"
+ },
+ {
+  "sig": "$pbkdf2-sha256$",
+  "default_mode": "20300",
+  "modes": [
+   "20300",
+   "32060"
+  ],
+  "names": "Python passlib pbkdf2-sha256"
+ },
+ {
+  "sig": "$mongodb-scram$",
+  "default_mode": "24100",
+  "modes": [
+   "24100",
+   "24200"
+  ],
+  "names": "MongoDB ServerKey SCRAM-SHA-1"
+ },
+ {
+  "sig": "$bcrypt-sha256$",
+  "default_mode": "30601",
+  "modes": [
+   "30601"
+  ],
+  "names": "bcrypt(HMAC-SHA256($pass))"
+ },
+ {
+  "sig": "$axcrypt_sha1$",
+  "default_mode": "13300",
+  "modes": [
+   "13300"
+  ],
+  "names": "AxCrypt 1 in-memory SHA1"
+ },
+ {
+  "sig": "$encdv-pbkdf2$",
+  "default_mode": "29910",
+  "modes": [
+   "29910",
+   "29920"
+  ],
+  "names": "ENCsecurity Datavault (PBKDF2/no keychain)"
+ },
+ {
+  "sig": "$racf-kdfaes$",
+  "default_mode": "14200",
+  "modes": [
+   "14200"
+  ],
+  "names": "RACF KDFAES"
+ },
+ {
+  "sig": "$tacacs-plus$",
+  "default_mode": "16100",
+  "modes": [
+   "16100"
+  ],
+  "names": "TACACS+"
+ },
+ {
+  "sig": "$diskcryptor$",
+  "default_mode": "20011",
+  "modes": [
+   "20011",
+   "20012",
+   "20013"
+  ],
+  "names": "DiskCryptor SHA512 + XTS 512 bit"
+ },
+ {
+  "sig": "$blockchain$",
+  "default_mode": "12700",
+  "modes": [
+   "12700",
+   "15200",
+   "34700"
+  ],
+  "names": "Blockchain, My Wallet"
+ },
+ {
+  "sig": "$solarwinds$",
+  "default_mode": "21500",
+  "modes": [
+   "21500",
+   "21501"
+  ],
+  "names": "SolarWinds Orion"
+ },
+ {
+  "sig": "$xmpp-scram$",
+  "default_mode": "23200",
+  "modes": [
+   "23200"
+  ],
+  "names": "XMPP SCRAM PBKDF2-SHA1"
+ },
+ {
+  "sig": "$AWS-Sig-v4$",
+  "default_mode": "28700",
+  "modes": [
+   "28700"
+  ],
+  "names": "Amazon AWS Signature Version 4"
+ },
+ {
+  "sig": "$episerver$",
+  "default_mode": "141",
+  "modes": [
+   "141",
+   "1441"
+  ],
+  "names": "Episerver 6.x < .NET 4"
+ },
+ {
+  "sig": "$oldoffice$",
+  "default_mode": "9700",
+  "modes": [
+   "9700",
+   "9720",
+   "9800",
+   "9820"
+  ],
+  "names": "MS Office <= 2003 $0/$1, MD5 + RC4"
+ },
+ {
+  "sig": "$cryptoapi$",
+  "default_mode": "14500",
+  "modes": [
+   "14500"
+  ],
+  "names": "Linux Kernel Crypto API (2.4)"
+ },
+ {
+  "sig": "$krb5asrep$",
+  "default_mode": "18200",
+  "modes": [
+   "18200",
+   "32100",
+   "32200"
+  ],
+  "names": "Kerberos 5, etype 23, AS-REP"
+ },
+ {
+  "sig": "$bitlocker$",
+  "default_mode": "22100",
+  "modes": [
+   "22100"
+  ],
+  "names": "BitLocker"
+ },
+ {
+  "sig": "$bitwarden$",
+  "default_mode": "23400",
+  "modes": [
+   "23400"
+  ],
+  "names": "Bitwarden"
+ },
+ {
+  "sig": "$teamspeak$",
+  "default_mode": "28300",
+  "modes": [
+   "28300"
+  ],
+  "names": "Teamspeak 3 (channel hash)"
+ },
+ {
+  "sig": "$truecrypt$",
+  "default_mode": "29311",
+  "modes": [
+   "29311",
+   "29312",
+   "29313",
+   "29321",
+   "29322",
+   "29323",
+   "29331",
+   "29332",
+   "29333",
+   "29341",
+   "29342",
+   "29343"
+  ],
+  "names": "TrueCrypt RIPEMD160 + XTS 512 bit"
+ },
+ {
+  "sig": "$veracrypt$",
+  "default_mode": "29411",
+  "modes": [
+   "29411",
+   "29412",
+   "29413",
+   "29421",
+   "29422",
+   "29423",
+   "29431",
+   "29432",
+   "29433",
+   "29441",
+   "29442",
+   "29443",
+   "29451",
+   "29452",
+   "29453",
+   "29461",
+   "29462",
+   "29463",
+   "29471",
+   "29472",
+   "29473",
+   "29481",
+   "29482",
+   "29483"
+  ],
+  "names": "VeraCrypt RIPEMD160 + XTS 512 bit"
+ },
+ {
+  "sig": "$dogechain$",
+  "default_mode": "32500",
+  "modes": [
+   "32500"
+  ],
+  "names": "Dogechain.info Wallet"
+ },
+ {
+  "sig": "$cram_md5$",
+  "default_mode": "10200",
+  "modes": [
+   "10200"
+  ],
+  "names": "CRAM-MD5"
+ },
+ {
+  "sig": "$postgres$",
+  "default_mode": "11100",
+  "modes": [
+   "11100"
+  ],
+  "names": "PostgreSQL CRAM (MD5)"
+ },
+ {
+  "sig": "$ecryptfs$",
+  "default_mode": "12200",
+  "modes": [
+   "12200"
+  ],
+  "names": "eCryptfs"
+ },
+ {
+  "sig": "$jksprivk$",
+  "default_mode": "15500",
+  "modes": [
+   "15500"
+  ],
+  "names": "JKS Java Key Store Private Keys (SHA1)"
+ },
+ {
+  "sig": "$ethereum$",
+  "default_mode": "15600",
+  "modes": [
+   "15600",
+   "15700",
+   "16300"
+  ],
+  "names": "Ethereum Wallet, PBKDF2-HMAC-SHA256"
+ },
+ {
+  "sig": "$electrum$",
+  "default_mode": "16600",
+  "modes": [
+   "16600",
+   "21700",
+   "21800"
+  ],
+  "names": "Electrum Wallet (Salt-Type 1-3)"
+ },
+ {
+  "sig": "$telegram$",
+  "default_mode": "22301",
+  "modes": [
+   "22301",
+   "22600",
+   "24500"
+  ],
+  "names": "Telegram Mobile App Passcode (SHA256)"
+ },
+ {
+  "sig": "$aescrypt$",
+  "default_mode": "22400",
+  "modes": [
+   "22400"
+  ],
+  "names": "AES Crypt (SHA256)"
+ },
+ {
+  "sig": "$multibit$",
+  "default_mode": "22500",
+  "modes": [
+   "22500",
+   "22700",
+   "27700"
+  ],
+  "names": "MultiBit Classic .key (MD5)"
+ },
+ {
+  "sig": "$keychain$",
+  "default_mode": "23100",
+  "modes": [
+   "23100"
+  ],
+  "names": "Apple Keychain"
+ },
+ {
+  "sig": "$WINHELLO$",
+  "default_mode": "28100",
+  "modes": [
+   "28100"
+  ],
+  "names": "Windows Hello PIN/Password"
+ },
+ {
+  "sig": "$argon2id$",
+  "default_mode": "34000",
+  "modes": [
+   "34000",
+   "70000"
+  ],
+  "names": "Argon2"
+ },
+ {
+  "sig": "$mysqlna$",
+  "default_mode": "11200",
+  "modes": [
+   "11200"
+  ],
+  "names": "MySQL CRAM (SHA1)"
+ },
+ {
+  "sig": "$bitcoin$",
+  "default_mode": "11300",
+  "modes": [
+   "11300"
+  ],
+  "names": "Bitcoin/Litecoin wallet.dat"
+ },
+ {
+  "sig": "$krb5tgs$",
+  "default_mode": "13100",
+  "modes": [
+   "13100",
+   "19600",
+   "19700"
+  ],
+  "names": "Kerberos 5, etype 23, TGS-REP"
+ },
+ {
+  "sig": "$axcrypt$",
+  "default_mode": "13200",
+  "modes": [
+   "13200",
+   "23500",
+   "23600"
+  ],
+  "names": "AxCrypt 1"
+ },
+ {
+  "sig": "$keepass$",
+  "default_mode": "13400",
+  "modes": [
+   "13400",
+   "34300"
+  ],
+  "names": "KeePass (KDBX v2/v3)"
+ },
+ {
+  "sig": "$DPAPImk$",
+  "default_mode": "15300",
+  "modes": [
+   "15300",
+   "15310",
+   "15900",
+   "15910"
+  ],
+  "names": "DPAPI masterkey file v1 (context 1 and 2)"
+ },
+ {
+  "sig": "$ansible$",
+  "default_mode": "16900",
+  "modes": [
+   "16900"
+  ],
+  "names": "Ansible Vault"
+ },
+ {
+  "sig": "$stellar$",
+  "default_mode": "25500",
+  "modes": [
+   "25500"
+  ],
+  "names": "Stargazer Stellar Wallet XLM"
+ },
+ {
+  "sig": "$mozilla$",
+  "default_mode": "26000",
+  "modes": [
+   "26000",
+   "26100"
+  ],
+  "names": "Mozilla key3.db"
+ },
+ {
+  "sig": "$radmin3$",
+  "default_mode": "29200",
+  "modes": [
+   "29200"
+  ],
+  "names": "Radmin3"
+ },
+ {
+  "sig": "$sntp-ms$",
+  "default_mode": "31300",
+  "modes": [
+   "31300"
+  ],
+  "names": "MS SNTP"
+ },
+ {
+  "sig": "$BLAKE2$",
+  "default_mode": "31000",
+  "modes": [
+   "31000",
+   "34800",
+   "34810",
+   "34820",
+   "600",
+   "610",
+   "620"
+  ],
+  "names": "BLAKE2b-512"
+ },
+ {
+  "sig": "$krb5pa$",
+  "default_mode": "19800",
+  "modes": [
+   "19800",
+   "19900",
+   "7500"
+  ],
+  "names": "Kerberos 5, etype 23, AS-REQ Pre-Auth"
+ },
+ {
+  "sig": "$office$",
+  "default_mode": "25300",
+  "modes": [
+   "25300",
+   "9400",
+   "9500",
+   "9600"
+  ],
+  "names": "MS Office 2007"
+ },
+ {
+  "sig": "$shiro1$",
+  "default_mode": "12150",
+  "modes": [
+   "12150"
+  ],
+  "names": "Apache Shiro 1 SHA-512"
+ },
+ {
+  "sig": "$pkzip2$",
+  "default_mode": "17200",
+  "modes": [
+   "17200",
+   "17210",
+   "17220",
+   "17225",
+   "17230"
+  ],
+  "names": "PKZIP (Compressed)"
+ },
+ {
+  "sig": "$pbkdf2$",
+  "default_mode": "20400",
+  "modes": [
+   "20400"
+  ],
+  "names": "Python passlib pbkdf2-sha1"
+ },
+ {
+  "sig": "$krb5db$",
+  "default_mode": "28800",
+  "modes": [
+   "28800",
+   "28900"
+  ],
+  "names": "Kerberos 5, etype 17, DB"
+ },
+ {
+  "sig": "$mysql$",
+  "default_mode": "7401",
+  "modes": [
+   "7401"
+  ],
+  "names": "MySQL $A$ (sha256crypt)"
+ },
+ {
+  "sig": "$sshng$",
+  "default_mode": "22911",
+  "modes": [
+   "22911",
+   "22921",
+   "22931",
+   "22941",
+   "22951"
+  ],
+  "names": "RSA/DSA/EC/OpenSSH Private Keys ($0$)"
+ },
+ {
+  "sig": "$iwork$",
+  "default_mode": "23300",
+  "modes": [
+   "23300"
+  ],
+  "names": "Apple iWork"
+ },
+ {
+  "sig": "$encdv$",
+  "default_mode": "29930",
+  "modes": [
+   "29930",
+   "29940"
+  ],
+  "names": "ENCsecurity Datavault (MD5/no keychain)"
+ },
+ {
+  "sig": "$apr1$",
+  "default_mode": "1600",
+  "modes": [
+   "1600"
+  ],
+  "names": "Apache $apr1$ MD5, md5apr1, MD5 (APR)"
+ },
+ {
+  "sig": "$DCC2$",
+  "default_mode": "2100",
+  "modes": [
+   "2100"
+  ],
+  "names": "Domain Cached Credentials 2 (DCC2), MS Cache 2"
+ },
+ {
+  "sig": "$PHPS$",
+  "default_mode": "2612",
+  "modes": [
+   "2612"
+  ],
+  "names": "PHPS"
+ },
+ {
+  "sig": "$racf$",
+  "default_mode": "8500",
+  "modes": [
+   "8500"
+  ],
+  "names": "RACF"
+ },
+ {
+  "sig": "$RAR3$",
+  "default_mode": "12500",
+  "modes": [
+   "12500",
+   "23700",
+   "23800"
+  ],
+  "names": "RAR3-hp"
+ },
+ {
+  "sig": "$rar5$",
+  "default_mode": "13000",
+  "modes": [
+   "13000"
+  ],
+  "names": "RAR5"
+ },
+ {
+  "sig": "$zip2$",
+  "default_mode": "13600",
+  "modes": [
+   "13600"
+  ],
+  "names": "WinZip"
+ },
+ {
+  "sig": "$sha1$",
+  "default_mode": "15100",
+  "modes": [
+   "15100"
+  ],
+  "names": "Juniper/NetBSD sha1crypt"
+ },
+ {
+  "sig": "$fvde$",
+  "default_mode": "16700",
+  "modes": [
+   "16700",
+   "18300"
+  ],
+  "names": "FileVault 2"
+ },
+ {
+  "sig": "$zip3$",
+  "default_mode": "23001",
+  "modes": [
+   "23001",
+   "23002",
+   "23003"
+  ],
+  "names": "SecureZIP AES-128"
+ },
+ {
+  "sig": "$bcve$",
+  "default_mode": "23900",
+  "modes": [
+   "23900",
+   "24000"
+  ],
+  "names": "BestCrypt v3 Volume Encryption"
+ },
+ {
+  "sig": "$uido$",
+  "default_mode": "26500",
+  "modes": [
+   "26500"
+  ],
+  "names": "iPhone passcode (UID key + System Keybag)"
+ },
+ {
+  "sig": "$vbox$",
+  "default_mode": "27500",
+  "modes": [
+   "27500",
+   "27600"
+  ],
+  "names": "VirtualBox (PBKDF2-HMAC-SHA256 & AES-128-XTS)"
+ },
+ {
+  "sig": "$sspr$",
+  "default_mode": "32000",
+  "modes": [
+   "32000",
+   "32010",
+   "32020",
+   "32030",
+   "32031",
+   "32040",
+   "32041"
+  ],
+  "names": "NetIQ SSPR (MD5)"
+ },
+ {
+  "sig": "$luks$",
+  "default_mode": "34100",
+  "modes": [
+   "34100"
+  ],
+  "names": "LUKS v2 argon2 + SHA-256 + AES"
+ },
+ {
+  "sig": "$fde$",
+  "default_mode": "8800",
+  "modes": [
+   "8800"
+  ],
+  "names": "Android FDE <= 4.3"
+ },
+ {
+  "sig": "$pdf$",
+  "default_mode": "10400",
+  "modes": [
+   "10400",
+   "10420",
+   "10500",
+   "10510",
+   "10600",
+   "10700",
+   "25400"
+  ],
+  "names": "PDF 1.1 - 1.3 (Acrobat 2 - 4)"
+ },
+ {
+  "sig": "$sip$",
+  "default_mode": "11400",
+  "modes": [
+   "11400"
+  ],
+  "names": "SIP digest authentication (MD5)"
+ },
+ {
+  "sig": "$ASN$",
+  "default_mode": "16200",
+  "modes": [
+   "16200"
+  ],
+  "names": "Apple Secure Notes"
+ },
+ {
+  "sig": "$gpg$",
+  "default_mode": "17010",
+  "modes": [
+   "17010",
+   "17020"
+  ],
+  "names": "GPG (AES-128/AES-256 (SHA-1($pass)))"
+ },
+ {
+  "sig": "$odf$",
+  "default_mode": "18400",
+  "modes": [
+   "18400",
+   "18600"
+  ],
+  "names": "Open Document Format (ODF) 1.2 (SHA-256, AES)"
+ },
+ {
+  "sig": "$SHA$",
+  "default_mode": "20711",
+  "modes": [
+   "20711"
+  ],
+  "names": "AuthMe sha256"
+ },
+ {
+  "sig": "$PEM$",
+  "default_mode": "24410",
+  "modes": [
+   "24410",
+   "24420"
+  ],
+  "names": "PKCS#8 Private Keys (PBKDF2-HMAC-SHA1 + 3DES/AES)"
+ },
+ {
+  "sig": "$vmx$",
+  "default_mode": "27400",
+  "modes": [
+   "27400"
+  ],
+  "names": "VMware VMX (PBKDF2-HMAC-SHA1 + AES-256-CBC)"
+ },
+ {
+  "sig": "$vbk$",
+  "default_mode": "31200",
+  "modes": [
+   "31200"
+  ],
+  "names": "Veeam VBK"
+ },
+ {
+  "sig": "$kgb$",
+  "default_mode": "32700",
+  "modes": [
+   "32700"
+  ],
+  "names": "Kremlin Encrypt 3.0 w/NewDES"
+ },
+ {
+  "sig": "$sm3$",
+  "default_mode": "35100",
+  "modes": [
+   "35100"
+  ],
+  "names": "sm3crypt $sm3$, SM3 (Unix)"
+ },
+ {
+  "sig": "$2a$",
+  "default_mode": "25600",
+  "modes": [
+   "25600",
+   "25800",
+   "28400",
+   "3200",
+   "33800"
+  ],
+  "names": "bcrypt $2*$, Blowfish (Unix)"
+ },
+ {
+  "sig": "$ml$",
+  "default_mode": "7100",
+  "modes": [
+   "7100"
+  ],
+  "names": "macOS v10.8+ (PBKDF2-SHA512)"
+ },
+ {
+  "sig": "$7z$",
+  "default_mode": "11600",
+  "modes": [
+   "11600"
+  ],
+  "names": "7-Zip"
+ },
+ {
+  "sig": "$ab$",
+  "default_mode": "18900",
+  "modes": [
+   "18900"
+  ],
+  "names": "Android Backup"
+ },
+ {
+  "sig": "$2b$",
+  "default_mode": "30600",
+  "modes": [
+   "30600"
+  ],
+  "names": "bcrypt(sha256($pass))"
+ },
+ {
+  "sig": "$P$",
+  "default_mode": "400",
+  "modes": [
+   "400"
+  ],
+  "names": "phpass"
+ },
+ {
+  "sig": "$1$",
+  "default_mode": "500",
+  "modes": [
+   "500"
+  ],
+  "names": "md5crypt, MD5 (Unix), Cisco-IOS $1$ (MD5)"
+ },
+ {
+  "sig": "$6$",
+  "default_mode": "1800",
+  "modes": [
+   "1800"
+  ],
+  "names": "sha512crypt $6$, SHA512 (Unix)"
+ },
+ {
+  "sig": "$B$",
+  "default_mode": "3711",
+  "modes": [
+   "3711"
+  ],
+  "names": "MediaWiki B type"
+ },
+ {
+  "sig": "$5$",
+  "default_mode": "7400",
+  "modes": [
+   "7400"
+  ],
+  "names": "sha256crypt $5$, SHA256 (Unix)"
+ },
+ {
+  "sig": "$S$",
+  "default_mode": "7900",
+  "modes": [
+   "7900"
+  ],
+  "names": "Drupal7"
+ },
+ {
+  "sig": "$8$",
+  "default_mode": "9200",
+  "modes": [
+   "9200"
+  ],
+  "names": "Cisco-IOS $8$ (PBKDF2-SHA256)"
+ },
+ {
+  "sig": "$9$",
+  "default_mode": "9300",
+  "modes": [
+   "9300"
+  ],
+  "names": "Cisco-IOS $9$ (scrypt)"
+ }
+]
