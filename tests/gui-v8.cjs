@@ -3,7 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
-const root = path.resolve(__dirname, '../..');
+const root = path.resolve(__dirname, '..');
 const evidence = path.join(root, '.v8-reference', 'gui');
 fs.mkdirSync(evidence, { recursive: true });
 const dictionary = path.join(evidence, 'words.txt');

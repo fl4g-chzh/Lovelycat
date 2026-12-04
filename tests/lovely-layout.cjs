@@ -77,7 +77,7 @@ async function main() {
   let linked = false;
   try {
     if (standalone) {
-      const runtime = path.resolve(root, '..', runtimePath);
+      const runtime = process.env.LOVELYCAT_RUNTIME_DIR || path.join(root, runtimePath);
       await fs.access(path.join(runtime, 'python.exe'));
       await fs.mkdir(path.dirname(runtimeLink), { recursive: true });
       await fs.symlink(runtime, runtimeLink, 'junction');
@@ -477,8 +477,12 @@ async function exerciseHashPreviews() {
 }
 
 async function checkSettings(client, temp, modeCount) {
-  const installedConfigPath = path.resolve(root, '..', 'hashcat-gui-config.json');
-  const installedConfig = await fs.readFile(installedConfigPath);
+  const installedConfigPath = path.join(root, 'hashcat-gui-config.json');
+  const readInstalledConfig = () => fs.readFile(installedConfigPath).catch(error => {
+    if (error.code !== 'ENOENT') throw error;
+    return null;
+  });
+  const installedConfig = await readInstalledConfig();
   const localConfigPath = path.join(temp, 'hashcat-gui-config.json');
   await client.evaluate("document.querySelector('[data-view=settings]').click()");
   const state = await client.evaluate('(' + exerciseSettings.toString() + ')()');
@@ -499,7 +503,7 @@ async function checkSettings(client, temp, modeCount) {
   assert.equal(stored.hashcatPath, path.resolve(engineDir));
   assert.match(await client.evaluate("document.getElementById('settingsStatus').textContent"), /\u914d\u7f6e\u5df2\u4fdd\u5b58/);
   assert.deepEqual(JSON.parse(await fs.readFile(localConfigPath, 'utf8')), stored);
-  assert.deepEqual(await fs.readFile(installedConfigPath), installedConfig, 'saving edits only the isolated configuration');
+  assert.deepEqual(await readInstalledConfig(), installedConfig, 'saving edits only the isolated configuration');
   await client.evaluate('window.settingsReloadMarker = true');
   await client.send('Page.reload');
   await waitFor(() => client.evaluate("!window.settingsReloadMarker && typeof hashcatInfo === 'object' && hashcatInfo?.modes?.length && document.getElementById('forceCPU').checked").catch(() => false), 'settings reload');

@@ -1,7 +1,7 @@
 use std::{fs, path::Path};
 
 fn main() {
-    let assets = Path::new("../../assets");
+    let assets = Path::new("../assets");
     for (name, destination) in [
         ("lovelycat-toolbar.png", "../frontend/brand-icon.png"),
         ("lovelycat.ico", "icons/icon.ico"),

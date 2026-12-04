@@ -108,7 +108,7 @@ test('v8 legacy identifiers select existing canonical options without adding dup
   assert.equal(setters.length, 1, 'every programmatic mode selection goes through selectHashMode');
 });
 test('alias mapping matches the complete shipped official migration table', () => {
-  const engineDir = process.env.HASHCAT_V8_DIR || path.join(__dirname, '../../engines/hashcat-8.0.0');
+  const engineDir = process.env.HASHCAT_V8_DIR || path.join(__dirname, '../engines/hashcat-8.0.0');
   const docPath = path.join(engineDir, 'docs/hashcat-hash-recipe.md');
   const official = fs.readFileSync(docPath, 'utf8');
   const pairs = [...official.matchAll(/^\| (\d+) \| (40\d+) \|/gm)].map(match => [match[1], match[2]]);
